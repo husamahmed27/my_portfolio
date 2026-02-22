@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global styles and helpers used across the single-page portfolio. */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+::selection {
+  @apply bg-blue-500/30;
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/80 backdrop-blur-sm dark:bg-slate-900/70;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-500 via-cyan-500 to-blue-700 bg-clip-text text-transparent;
+  }
+}
